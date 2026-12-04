@@ -6,6 +6,9 @@
     <img src="https://img.shields.io/badge/Maven-240B0C?style=for-the-badge&logo=apachemaven&logoColor=F3E3B2" alt="Maven" />
     <img src="https://img.shields.io/badge/MVC_Architecture-74070D?style=for-the-badge" alt="MVC Architecture" />
   </p>
+
+  <p align="center"><img src="assets/dashboard.png" alt="WMS Current Stock Dashboard" width="60%" /></p>
+  
 </div>
 
 ---
